@@ -10,9 +10,8 @@ PiWeb MeshModel is developed using [Git Flow](https://www.atlassian.com/git/tuto
 
 ## Branches
 
-Most branches follow the Git Flow scheme. To start developing, initialize *Git Flow* and use the default branch prefixes, except for two of them:
+Most branches follow the Git Flow scheme. To start developing, initialize *Git Flow* and use the default branch prefixes, except for this one:
 
-+ feature branch prefix: `feature/PIX-` (use a texteditor to remove the trailing `/` in `.git/config` after initialization
 + version prefix: `release/`
 
 To start a new feature, create a new branch with *Git Flow*:
